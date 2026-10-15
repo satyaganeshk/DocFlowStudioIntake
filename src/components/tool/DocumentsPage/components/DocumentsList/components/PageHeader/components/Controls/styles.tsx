@@ -1,0 +1,24 @@
+export const styles = {
+  popoverPaper: {
+    borderRadius: 3,
+    boxShadow: '0 10px 40px rgba(0,0,0,0.15)',
+    border: '1px solid #e5e7eb',
+    mt: 1,
+  },
+  panel: {
+    p: 2.5,
+    width: 360,
+    display: 'flex',
+    flexDirection: 'column',
+    gap: 1,
+  },
+  toggleRow: {
+    display: 'flex',
+    alignItems: 'center',
+    justifyContent: 'space-between',
+    ml: 0,
+  },
+  infoText: {
+    display: 'block',
+  },
+};

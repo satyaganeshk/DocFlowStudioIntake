@@ -1,0 +1,14 @@
+{
+  "configurations": [
+    {
+      "type": "node-terminal",
+      "request": "launch",
+      "name": "Launch and Debug",
+      "envFile": "${workspaceFolder}/.env",
+      "skipFiles": ["${workspaceFolder}/node_modules/cls-hooked/**", "${workspaceFolder}/node_modules/async-listener/**", "<node_internals>/**"],
+      "sourceMaps": true,
+      "cwd": "${workspaceFolder}/",
+      "command": "npm run build ; npm run local"
+    }
+  ]
+}

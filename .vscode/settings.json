@@ -1,0 +1,7 @@
+{
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "editor.formatOnSave": true,
+  "editor.bracketPairColorization.enabled": true,
+  "editor.mouseWheelZoom": true,
+  "prettier.configPath": "./.vscode/.prettierrc"
+}

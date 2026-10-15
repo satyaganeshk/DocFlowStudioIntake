@@ -1,0 +1,1102 @@
+{
+  "fields": [
+    {
+      "fieldName": "Form Version Date",
+      "dataType": "string",
+      "fieldType": "purple",
+      "validationRule": "ValidateFormVersion"
+    },
+    {
+      "fieldName": "Property State",
+      "dataType": "string",
+      "fieldType": "green",
+      "validationRule": "ValidatePropertyState"
+    },
+    {
+      "fieldName": "Property County",
+      "dataType": "string",
+      "fieldType": "green",
+      "validationRule": "ValidatePropertyCounty"
+    },
+    {
+      "fieldName": "Property City",
+      "dataType": "string",
+      "fieldType": "green",
+      "validationRule": "ValidatePropertyCity"
+    },
+    {
+      "fieldName": "Property Street Number",
+      "dataType": "string",
+      "fieldType": "green",
+      "validationRule": "ValidatePropertyStreetNumber"
+    },
+    {
+      "fieldName": "Property Street Address",
+      "dataType": "string",
+      "fieldType": "green",
+      "validationRule": "ValidatePropertyStreetAddress"
+    },
+    {
+      "fieldName": "Postal Code",
+      "dataType": "string",
+      "fieldType": "green",
+      "validationRule": "ValidatePostalCode"
+    },
+    {
+      "fieldName": "Zip Code",
+      "dataType": "string",
+      "fieldType": "green",
+      "validationRule": "ValidatePostalCode"
+    },
+    {
+      "fieldName": "Property Zip Code",
+      "dataType": "string",
+      "fieldType": "green",
+      "validationRule": "ValidatePostalCode"
+    },
+    {
+      "fieldName": "Plan Number",
+      "dataType": "string",
+      "fieldType": "blue",
+      "validationRule": "Optional for review"
+    },
+    {
+      "fieldName": "Lot Number",
+      "dataType": "string",
+      "fieldType": "blue",
+      "validationRule": "Optional for review"
+    },
+    {
+      "fieldName": "Property Address",
+      "dataType": "string",
+      "fieldType": "green",
+      "validationRule": "ValidateSkyslopeAddress"
+    },
+    {
+      "fieldName": "Property Direction",
+      "dataType": "string",
+      "fieldType": "red",
+      "validationRule": "This field must contain a value"
+    },
+    {
+      "fieldName": "Property Unit",
+      "dataType": "string",
+      "fieldType": "red",
+      "validationRule": "This field must contain a value"
+    },
+    {
+      "fieldName": "Property Street Name",
+      "dataType": "string",
+      "fieldType": "green",
+      "validationRule": "ValidatePropertyStreetName"
+    },
+    {
+      "fieldName": "Year Built",
+      "dataType": "string",
+      "fieldType": "green",
+      "validationRule": "ValidatePropertyYearBuilt"
+    },
+    {
+      "fieldName": "Buyer 1 Name",
+      "dataType": "string",
+      "fieldType": "green",
+      "validationRule": "ValidateBuyerFullName",
+      "hideCondition": [
+        {
+          "condition": "isMultipleDataPresent",
+          "fieldName": "buyer_1"
+        }
+      ]
+    },
+    {
+      "fieldName": "Buyer 1 Signature Present",
+      "dataType": "string",
+      "fieldType": "red",
+      "validationRule": "This field must contain a value",
+      "hideCondition": [
+        {
+          "condition": "isMultipleDataPresent",
+          "fieldName": "buyer_1"
+        }
+      ]
+    },
+    {
+      "fieldName": "Buyer 1 Signature Date",
+      "dataType": "string",
+      "fieldType": "red",
+      "validationRule": "This field must contain a value",
+      "hideCondition": [
+        {
+          "condition": "isMultipleDataPresent",
+          "fieldName": "buyer_1"
+        }
+      ]
+    },
+    {
+      "fieldName": "Buyer 1 Initials Present",
+      "dataType": "string",
+      "fieldType": "red",
+      "validationRule": "This field must contain a value",
+      "hideCondition": [
+        {
+          "condition": "isMultipleDataPresent",
+          "fieldName": "buyer_1"
+        }
+      ]
+    },
+    {
+      "fieldName": "Buyer 1 Email",
+      "dataType": "string",
+      "fieldType": "red",
+      "validationRule": "This field must contain a value",
+      "hideCondition": [
+        {
+          "condition": "isMultipleDataPresent",
+          "fieldName": "buyer_1"
+        }
+      ]
+    },
+    {
+      "fieldName": "Buyer 1 Phone Number",
+      "dataType": "string",
+      "fieldType": "red",
+      "validationRule": "This field must contain a value",
+      "hideCondition": [
+        {
+          "condition": "isMultipleDataPresent",
+          "fieldName": "buyer_1"
+        }
+      ]
+    },
+    {
+      "fieldName": "Buyer 2 Name",
+      "dataType": "string",
+      "fieldType": "green",
+      "hideCondition": [
+        {
+          "condition": "isMultipleDataPresent",
+          "fieldName": "buyer_2"
+        }
+      ],
+      "validationRule": "ValidateBuyerFullName"
+    },
+    {
+      "fieldName": "Buyer 2 Signature Present",
+      "dataType": "string",
+      "fieldType": "red",
+      "hideCondition": [
+        {
+          "condition": "isMultipleDataPresent",
+          "fieldName": "buyer_2"
+        }
+      ],
+      "validationRule": "This field must contain a value"
+    },
+    {
+      "fieldName": "Buyer 2 Signature Date",
+      "dataType": "string",
+      "fieldType": "red",
+      "hideCondition": [
+        {
+          "condition": "isMultipleDataPresent",
+          "fieldName": "buyer_2"
+        }
+      ],
+      "validationRule": "This field must contain a value"
+    },
+    {
+      "fieldName": "Buyer 2 Initials Present",
+      "dataType": "string",
+      "fieldType": "red",
+      "hideCondition": [
+        {
+          "condition": "isMultipleDataPresent",
+          "fieldName": "buyer_2"
+        }
+      ],
+      "validationRule": "This field must contain a value"
+    },
+    {
+      "fieldName": "Buyer 2 Email",
+      "dataType": "string",
+      "fieldType": "red",
+      "hideCondition": [
+        {
+          "condition": "isMultipleDataPresent",
+          "fieldName": "buyer_2"
+        }
+      ],
+      "validationRule": "This field must contain a value"
+    },
+    {
+      "fieldName": "Buyer 2 Phone Number",
+      "dataType": "string",
+      "fieldType": "red",
+      "hideCondition": [
+        {
+          "condition": "isMultipleDataPresent",
+          "fieldName": "buyer_2"
+        }
+      ],
+      "validationRule": "This field must contain a value"
+    },
+    {
+      "fieldName": "Seller 1 Name",
+      "dataType": "string",
+      "fieldType": "green",
+      "hideCondition": [
+        {
+          "condition": "isMultipleDataPresent",
+          "fieldName": "seller_1"
+        }
+      ],
+      "validationRule": "ValidateSellersFullName"
+    },
+    {
+      "fieldName": "Seller 1 Signature Present",
+      "dataType": "string",
+      "fieldType": "red",
+      "hideCondition": [
+        {
+          "condition": "isMultipleDataPresent",
+          "fieldName": "seller_1"
+        }
+      ],
+      "validationRule": "This field must contain a value"
+    },
+    {
+      "fieldName": "Seller 1 Signature Date",
+      "dataType": "string",
+      "fieldType": "red",
+      "hideCondition": [
+        {
+          "condition": "isMultipleDataPresent",
+          "fieldName": "seller_1"
+        }
+      ],
+      "validationRule": "This field must contain a value"
+    },
+    {
+      "fieldName": "Seller 1 Initials Present",
+      "dataType": "string",
+      "fieldType": "red",
+      "hideCondition": [
+        {
+          "condition": "isMultipleDataPresent",
+          "fieldName": "seller_1"
+        }
+      ],
+      "validationRule": "This field must contain a value"
+    },
+    {
+      "fieldName": "Seller 1 Email",
+      "dataType": "string",
+      "fieldType": "red",
+      "hideCondition": [
+        {
+          "condition": "isMultipleDataPresent",
+          "fieldName": "seller_1"
+        }
+      ],
+      "validationRule": "This field must contain a value"
+    },
+    {
+      "fieldName": "Seller 1 Phone Number",
+      "dataType": "string",
+      "fieldType": "red",
+      "hideCondition": [
+        {
+          "condition": "isMultipleDataPresent",
+          "fieldName": "seller_1"
+        }
+      ],
+      "validationRule": "This field must contain a value"
+    },
+    {
+      "fieldName": "Seller 2 Name",
+      "dataType": "string",
+      "fieldType": "green",
+      "hideCondition": [
+        {
+          "condition": "isMultipleDataPresent",
+          "fieldName": "seller_2"
+        }
+      ],
+      "validationRule": "ValidateSellersFullName"
+    },
+    {
+      "fieldName": "Seller 2 Signature Present",
+      "dataType": "string",
+      "fieldType": "red",
+      "hideCondition": [
+        {
+          "condition": "isMultipleDataPresent",
+          "fieldName": "seller_2"
+        }
+      ],
+      "validationRule": "This field must contain a value"
+    },
+    {
+      "fieldName": "Seller 2 Signature Date",
+      "dataType": "string",
+      "fieldType": "red",
+      "hideCondition": [
+        {
+          "condition": "isMultipleDataPresent",
+          "fieldName": "seller_2"
+        }
+      ],
+      "validationRule": "This field must contain a value"
+    },
+    {
+      "fieldName": "Seller 2 Initials Present",
+      "dataType": "string",
+      "fieldType": "red",
+      "hideCondition": [
+        {
+          "condition": "isMultipleDataPresent",
+          "fieldName": "seller_2"
+        }
+      ],
+      "validationRule": "This field must contain a value"
+    },
+    {
+      "fieldName": "Seller 2 Email",
+      "dataType": "string",
+      "fieldType": "red",
+      "hideCondition": [
+        {
+          "condition": "isMultipleDataPresent",
+          "fieldName": "seller_2"
+        }
+      ],
+      "validationRule": "This field must contain a value"
+    },
+    {
+      "fieldName": "Seller 2 Phone Number",
+      "dataType": "string",
+      "fieldType": "red",
+      "hideCondition": [
+        {
+          "condition": "isMultipleDataPresent",
+          "fieldName": "seller_2"
+        }
+      ],
+      "validationRule": "This field must contain a value"
+    },
+    {
+      "fieldName": "Tenant 1 Name",
+      "dataType": "string",
+      "fieldType": "green",
+      "hideCondition": [
+        {
+          "condition": "isMultipleDataPresent",
+          "fieldName": "buyer_1"
+        }
+      ],
+      "validationRule": "ValidateTenantsFullName"
+    },
+    {
+      "fieldName": "Tenant 1 Signature Present",
+      "dataType": "string",
+      "fieldType": "red",
+      "hideCondition": [
+        {
+          "condition": "isMultipleDataPresent",
+          "fieldName": "buyer_1"
+        }
+      ],
+      "validationRule": "This field must contain a value"
+    },
+    {
+      "fieldName": "Tenant 1 Signature Date",
+      "dataType": "string",
+      "fieldType": "red",
+      "hideCondition": [
+        {
+          "condition": "isMultipleDataPresent",
+          "fieldName": "buyer_1"
+        }
+      ],
+      "validationRule": "This field must contain a value"
+    },
+    {
+      "fieldName": "Tenant 1 Initials Present",
+      "dataType": "string",
+      "fieldType": "red",
+      "hideCondition": [
+        {
+          "condition": "isMultipleDataPresent",
+          "fieldName": "buyer_1"
+        }
+      ],
+      "validationRule": "This field must contain a value"
+    },
+    {
+      "fieldName": "Tenant 1 Email",
+      "dataType": "string",
+      "fieldType": "red",
+      "hideCondition": [
+        {
+          "condition": "isMultipleDataPresent",
+          "fieldName": "buyer_1"
+        }
+      ],
+      "validationRule": "This field must contain a value"
+    },
+    {
+      "fieldName": "Tenant 1 Phone Number",
+      "dataType": "string",
+      "fieldType": "red",
+      "hideCondition": [
+        {
+          "condition": "isMultipleDataPresent",
+          "fieldName": "buyer_1"
+        }
+      ],
+      "validationRule": "This field must contain a value"
+    },
+    {
+      "fieldName": "Tenant 2 Name",
+      "dataType": "string",
+      "fieldType": "green",
+      "hideCondition": [
+        {
+          "condition": "isMultipleDataPresent",
+          "fieldName": "buyer_2"
+        }
+      ],
+      "validationRule": "ValidateTenantsFullName"
+    },
+    {
+      "fieldName": "Tenant 2 Signature Present",
+      "dataType": "string",
+      "fieldType": "red",
+      "hideCondition": [
+        {
+          "condition": "isMultipleDataPresent",
+          "fieldName": "buyer_2"
+        }
+      ],
+      "validationRule": "This field must contain a value"
+    },
+    {
+      "fieldName": "Tenant 2 Signature Date",
+      "dataType": "string",
+      "fieldType": "red",
+      "hideCondition": [
+        {
+          "condition": "isMultipleDataPresent",
+          "fieldName": "buyer_2"
+        }
+      ],
+      "validationRule": "This field must contain a value"
+    },
+    {
+      "fieldName": "Tenant 2 Initials Present",
+      "dataType": "string",
+      "fieldType": "red",
+      "hideCondition": [
+        {
+          "condition": "isMultipleDataPresent",
+          "fieldName": "buyer_2"
+        }
+      ],
+      "validationRule": "This field must contain a value"
+    },
+    {
+      "fieldName": "Tenant 2 Email",
+      "dataType": "string",
+      "fieldType": "green",
+      "hideCondition": [
+        {
+          "condition": "isMultipleDataPresent",
+          "fieldName": "buyer_2"
+        }
+      ],
+      "validationRule": "This field must contain a value"
+    },
+    {
+      "fieldName": "Tenant 2 Phone Number",
+      "dataType": "string",
+      "fieldType": "green",
+      "hideCondition": [
+        {
+          "condition": "isMultipleDataPresent",
+          "fieldName": "buyer_2"
+        }
+      ],
+      "validationRule": "This field must contain a value"
+    },
+    {
+      "fieldName": "Landlord 1 Name",
+      "dataType": "string",
+      "fieldType": "green",
+      "hideCondition": [
+        {
+          "condition": "isMultipleDataPresent",
+          "fieldName": "seller_1"
+        }
+      ],
+      "validationRule": "ValidateLandlordsFullName"
+    },
+    {
+      "fieldName": "Landlord 1 Signature Present",
+      "dataType": "string",
+      "fieldType": "red",
+      "hideCondition": [
+        {
+          "condition": "isMultipleDataPresent",
+          "fieldName": "seller_1"
+        }
+      ],
+      "validationRule": "This field must contain a value"
+    },
+    {
+      "fieldName": "Landlord 1 Signature Date",
+      "dataType": "string",
+      "fieldType": "red",
+      "hideCondition": [
+        {
+          "condition": "isMultipleDataPresent",
+          "fieldName": "seller_1"
+        }
+      ],
+      "validationRule": "This field must contain a value"
+    },
+    {
+      "fieldName": "Landlord 1 Initials Present",
+      "dataType": "string",
+      "fieldType": "red",
+      "hideCondition": [
+        {
+          "condition": "isMultipleDataPresent",
+          "fieldName": "seller_1"
+        }
+      ],
+      "validationRule": "This field must contain a value"
+    },
+    {
+      "fieldName": "Landlord 1 Email",
+      "dataType": "string",
+      "fieldType": "red",
+      "hideCondition": [
+        {
+          "condition": "isMultipleDataPresent",
+          "fieldName": "seller_1"
+        }
+      ],
+      "validationRule": "This field must contain a value"
+    },
+    {
+      "fieldName": "Landlord 1 Phone Number",
+      "dataType": "string",
+      "fieldType": "red",
+      "hideCondition": [
+        {
+          "condition": "isMultipleDataPresent",
+          "fieldName": "seller_1"
+        }
+      ],
+      "validationRule": "This field must contain a value"
+    },
+    {
+      "fieldName": "Landlord 2 Name",
+      "dataType": "string",
+      "fieldType": "green",
+      "hideCondition": [
+        {
+          "condition": "isMultipleDataPresent",
+          "fieldName": "seller_2"
+        }
+      ],
+      "validationRule": "ValidateLandlordsFullName"
+    },
+    {
+      "fieldName": "Landlord 2 Signature Present",
+      "dataType": "string",
+      "fieldType": "red",
+      "hideCondition": [
+        {
+          "condition": "isMultipleDataPresent",
+          "fieldName": "seller_2"
+        }
+      ],
+      "validationRule": "This field must contain a value"
+    },
+    {
+      "fieldName": "Landlord 2 Signature Date",
+      "dataType": "string",
+      "fieldType": "red",
+      "hideCondition": [
+        {
+          "condition": "isMultipleDataPresent",
+          "fieldName": "seller_2"
+        }
+      ],
+      "validationRule": "This field must contain a value"
+    },
+    {
+      "fieldName": "Landlord 2 Initials Present",
+      "dataType": "string",
+      "fieldType": "red",
+      "hideCondition": [
+        {
+          "condition": "isMultipleDataPresent",
+          "fieldName": "seller_2"
+        }
+      ],
+      "validationRule": "This field must contain a value"
+    },
+    {
+      "fieldName": "Landlord 2 Email",
+      "dataType": "string",
+      "fieldType": "red",
+      "hideCondition": [
+        {
+          "condition": "isMultipleDataPresent",
+          "fieldName": "seller_2"
+        }
+      ],
+      "validationRule": "This field must contain a value"
+    },
+    {
+      "fieldName": "Landlord 2 Phone Number",
+      "dataType": "string",
+      "fieldType": "red",
+      "hideCondition": [
+        {
+          "condition": "isMultipleDataPresent",
+          "fieldName": "seller_2"
+        }
+      ],
+      "validationRule": "This field must contain a value"
+    },
+    {
+      "fieldName": "Client 1 Name",
+      "dataType": "string",
+      "fieldType": "green",
+      "hideCondition": [
+        {
+          "condition": "isMultipleDataPresent",
+          "fieldName": "seller_1::buyer_1"
+        }
+      ],
+      "validationRule": "ValidateSellersOrBuyersFullName"
+    },
+    {
+      "fieldName": "Client 2 Name",
+      "dataType": "string",
+      "fieldType": "green",
+      "hideCondition": [
+        {
+          "condition": "isMultipleDataPresent",
+          "fieldName": "seller_2::buyer_2"
+        }
+      ],
+      "validationRule": "ValidateSellersOrBuyersFullName"
+    },
+    {
+      "fieldName": "Listing Broker Signature Present",
+      "dataType": "string",
+      "fieldType": "red",
+      "validationRule": "This field must contain a value"
+    },
+    {
+      "fieldName": "Listing Broker Signature Date",
+      "dataType": "string",
+      "fieldType": "red",
+      "validationRule": "This field must contain a value"
+    },
+    {
+      "fieldName": "Listing Broker Initials Present",
+      "dataType": "string",
+      "fieldType": "red",
+      "validationRule": "This field must contain a value"
+    },
+    {
+      "fieldName": "Other Broker Signature Present",
+      "dataType": "string",
+      "fieldType": "red",
+      "validationRule": "This field must contain a value"
+    },
+    {
+      "fieldName": "Other Broker Signature Date",
+      "dataType": "string",
+      "fieldType": "red",
+      "validationRule": "This field must contain a value"
+    },
+    {
+      "fieldName": "Other Broker Initials Present",
+      "dataType": "string",
+      "fieldType": "red",
+      "validationRule": "This field must contain a value"
+    },
+    {
+      "fieldName": "Listing Broker Name",
+      "dataType": "string",
+      "fieldType": "red",
+      "validationRule": "This field must contain a value"
+    },
+    {
+      "fieldName": "Listing Brokerage Firm Name",
+      "dataType": "string",
+      "fieldType": "red",
+      "validationRule": "This field must contain a value"
+    },
+    {
+      "fieldName": "Other Broker Name",
+      "dataType": "string",
+      "fieldType": "red",
+      "validationRule": "This field must contain a value"
+    },
+    {
+      "fieldName": "Other Brokerage Firm Name",
+      "dataType": "string",
+      "fieldType": "red",
+      "validationRule": "This field must contain a value"
+    },
+    {
+      "fieldName": "Client 1 Signature Present",
+      "dataType": "string",
+      "fieldType": "red",
+      "hideCondition": [
+        {
+          "condition": "isMultipleDataPresent",
+          "fieldName": "seller_1::buyer_1"
+        }
+      ],
+      "validationRule": "This field must contain a value"
+    },
+    {
+      "fieldName": "Client 1 Signature Date",
+      "dataType": "string",
+      "fieldType": "red",
+      "hideCondition": [
+        {
+          "condition": "isMultipleDataPresent",
+          "fieldName": "seller_1::buyer_1"
+        }
+      ],
+      "validationRule": "This field must contain a value"
+    },
+    {
+      "fieldName": "Client 1 Initials Present",
+      "dataType": "string",
+      "fieldType": "red",
+      "hideCondition": [
+        {
+          "condition": "isMultipleDataPresent",
+          "fieldName": "seller_1::buyer_1"
+        }
+      ],
+      "validationRule": "This field must contain a value"
+    },
+    {
+      "fieldName": "Client 2 Signature Present",
+      "dataType": "string",
+      "fieldType": "red",
+      "hideCondition": [
+        {
+          "condition": "isMultipleDataPresent",
+          "fieldName": "seller_2::buyer_2"
+        }
+      ],
+      "validationRule": "This field must contain a value"
+    },
+    {
+      "fieldName": "Client 2 Signature Date",
+      "dataType": "string",
+      "fieldType": "red",
+      "hideCondition": [
+        {
+          "condition": "isMultipleDataPresent",
+          "fieldName": "seller_2::buyer_2"
+        }
+      ],
+      "validationRule": "This field must contain a value"
+    },
+    {
+      "fieldName": "Client 2 Initials Present",
+      "dataType": "string",
+      "fieldType": "red",
+      "hideCondition": [
+        {
+          "condition": "isMultipleDataPresent",
+          "fieldName": "seller_2::buyer_2"
+        }
+      ],
+      "validationRule": "This field must contain a value"
+    },
+    {
+      "fieldName": "Owner 1 Signature Present",
+      "dataType": "string",
+      "fieldType": "red",
+      "hideCondition": [
+        {
+          "condition": "isMultipleDataPresent",
+          "fieldName": "seller_1"
+        }
+      ],
+      "validationRule": "This field must contain a value"
+    },
+    {
+      "fieldName": "Owner 1 Signature Date",
+      "dataType": "string",
+      "fieldType": "red",
+      "hideCondition": [
+        {
+          "condition": "isMultipleDataPresent",
+          "fieldName": "seller_1"
+        }
+      ],
+      "validationRule": "This field must contain a value"
+    },
+    {
+      "fieldName": "Owner 1 Initials Present",
+      "dataType": "string",
+      "fieldType": "red",
+      "hideCondition": [
+        {
+          "condition": "isMultipleDataPresent",
+          "fieldName": "seller_1"
+        }
+      ],
+      "validationRule": "This field must contain a value"
+    },
+    {
+      "fieldName": "Owner 2 Signature Present",
+      "dataType": "string",
+      "fieldType": "red",
+      "hideCondition": [
+        {
+          "condition": "isMultipleDataPresent",
+          "fieldName": "seller_2"
+        }
+      ],
+      "validationRule": "This field must contain a value"
+    },
+    {
+      "fieldName": "Owner 2 Signature Date",
+      "dataType": "string",
+      "fieldType": "red",
+      "hideCondition": [
+        {
+          "condition": "isMultipleDataPresent",
+          "fieldName": "seller_2"
+        }
+      ],
+      "validationRule": "This field must contain a value"
+    },
+    {
+      "fieldName": "Owner 2 Initials Present",
+      "dataType": "string",
+      "fieldType": "red",
+      "hideCondition": [
+        {
+          "condition": "isMultipleDataPresent",
+          "fieldName": "seller_2"
+        }
+      ],
+      "validationRule": "This field must contain a value"
+    },
+    {
+      "fieldName": "Purchase Price",
+      "dataType": "string",
+      "fieldType": "green",
+      "validationRule": "ValidatePurchasePrice"
+    },
+    {
+      "fieldName": "Term Start Date",
+      "dataType": "string",
+      "fieldType": "red",
+      "validationRule": "This field must contain a value"
+    },
+    {
+      "fieldName": "Term End Date",
+      "dataType": "string",
+      "fieldType": "red",
+      "validationRule": "This field must contain a value"
+    },
+    {
+      "fieldName": "Listing Price",
+      "dataType": "string",
+      "fieldType": "green",
+      "validationRule": "ValidateListingPrice"
+    },
+    {
+      "fieldName": "Listing Date",
+      "dataType": "string",
+      "fieldType": "green",
+      "validationRule": "ValidateListingDate"
+    },
+    {
+      "fieldName": "Expiration Date",
+      "dataType": "string",
+      "fieldType": "green",
+      "validationRule": "ValidateExpirationDate"
+    },
+    {
+      "fieldName": "Escrow Agent",
+      "dataType": "string",
+      "fieldType": "green",
+      "validationRule": "ValidateEscrowCompanyBrokerName"
+    },
+    {
+      "fieldName": "Contract Date",
+      "dataType": "string",
+      "fieldType": "red",
+      "validationRule": "This field must contain a value"
+    },
+    {
+      "fieldName": "Escrow Company Name",
+      "dataType": "string",
+      "fieldType": "green",
+      "validationRule": "ValidateEscrowCompanyName"
+    },
+    {
+      "fieldName": "Escrow CompanyEmail",
+      "dataType": "string",
+      "fieldType": "red",
+      "validationRule": "This field must contain a value"
+    },
+    {
+      "fieldName": "Escrow Company Phone",
+      "dataType": "string",
+      "fieldType": "red",
+      "validationRule": "This field must contain a value"
+    },
+    {
+      "fieldName": "Escrow Closing Month",
+      "dataType": "string",
+      "fieldType": "red",
+      "validationRule": "This field must contain a value"
+    },
+    {
+      "fieldName": "Escrow Closing Day",
+      "dataType": "string",
+      "fieldType": "red",
+      "validationRule": "This field must contain a value"
+    },
+    {
+      "fieldName": "Escrow Closing Year",
+      "dataType": "string",
+      "fieldType": "red",
+      "validationRule": "This field must contain a value"
+    },
+    {
+      "fieldName": "Escrow Closing Date",
+      "dataType": "string",
+      "fieldType": "green",
+      "validationRule": "ValidateEscrowClosingDate"
+    },
+    {
+      "fieldName": "Escrow Company Broker Name",
+      "dataType": "string",
+      "fieldType": "green",
+      "validationRule": "ValidateEscrowCompanyBrokerName"
+    },
+    {
+      "fieldName": "Agent Name",
+      "dataType": "string",
+      "fieldType": "green",
+      "validationRule": "ValidateAgentName"
+    },
+    {
+      "fieldName": "Sellers or Buyers 1 Name",
+      "dataType": "string",
+      "fieldType": "green",
+      "hideCondition": [
+        {
+          "condition": "isMultipleDataPresent",
+          "fieldName": "seller_1::buyer_1"
+        }
+      ],
+      "validationRule": "ValidateSellersOrBuyersFullName"
+    },
+    {
+      "fieldName": "Sellers or Buyers 1 Signature Present",
+      "dataType": "string",
+      "fieldType": "red",
+      "hideCondition": [
+        {
+          "condition": "isMultipleDataPresent",
+          "fieldName": "seller_1::buyer_1"
+        }
+      ],
+      "validationRule": "This field must contain a value"
+    },
+    {
+      "fieldName": "Sellers or Buyers 2 Name",
+      "dataType": "string",
+      "fieldType": "green",
+      "hideCondition": [
+        {
+          "condition": "isMultipleDataPresent",
+          "fieldName": "seller_2::buyer_2"
+        }
+      ],
+      "validationRule": "ValidateSellersOrBuyersFullName"
+    },
+    {
+      "fieldName": "Sellers or Buyers 2 Signature Present",
+      "dataType": "string",
+      "fieldType": "red",
+      "validationRule": "This field must contain a value",
+      "hideCondition": [
+        {
+          "condition": "isMultipleDataPresent",
+          "fieldName": "seller_2::buyer_2"
+        }
+      ]
+    },
+    {
+      "fieldName": "Landlords or Tenants 1 Name",
+      "dataType": "string",
+      "fieldType": "green",
+      "validationRule": "ValidateSellersOrBuyersFullName",
+      "hideCondition": [
+        {
+          "condition": "isMultipleDataPresent",
+          "fieldName": "seller_1::buyer_1"
+        }
+      ]
+    },
+    {
+      "fieldName": "Landlords or Tenants 1 Signature Present",
+      "dataType": "string",
+      "fieldType": "red",
+      "validationRule": "This field must contain a value",
+      "hideCondition": [
+        {
+          "condition": "isMultipleDataPresent",
+          "fieldName": "seller_2::buyer_2"
+        }
+      ]
+    },
+    {
+      "fieldName": "Landlords or Tenants 2 Name",
+      "dataType": "string",
+      "fieldType": "green",
+      "validationRule": "ValidateSellersOrBuyersFullName",
+      "hideCondition": [
+        {
+          "condition": "isMultipleDataPresent",
+          "fieldName": "seller_2::buyer_2"
+        }
+      ]
+    },
+    {
+      "fieldName": "Landlords or Tenants 2 Signature Present",
+      "dataType": "string",
+      "fieldType": "red",
+      "validationRule": "This field must contain a value",
+      "hideCondition": [
+        {
+          "condition": "isMultipleDataPresent",
+          "fieldName": "seller_2::buyer_2"
+        }
+      ]
+    }
+  ]
+}

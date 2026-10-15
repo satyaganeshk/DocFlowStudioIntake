@@ -1,0 +1,273 @@
+export const styles = {
+  page: {
+    p: 3,
+    pt: 1.5,
+    minWidth: '600px',
+  },
+  toggleRow: {
+    display: 'flex',
+    justifyContent: 'center',
+    flexWrap: 'wrap',
+  },
+  titleText: {
+    mt: -3,
+  },
+  subtitleRow: {
+    display: 'flex',
+    justifyContent: 'space-between',
+    alignItems: 'center',
+    gap: 2,
+    mt: 0.5,
+    mb: 3,
+  },
+  subtitle: {
+    flex: 1,
+    minWidth: 0,
+  },
+  viewToggle: {
+    flexShrink: 0,
+    bgcolor: 'var(--grey-100)',
+    border: '1px solid var(--grey-200)',
+    borderRadius: 0,
+    p: 0,
+    gap: 0,
+    alignItems: 'stretch',
+    '& .MuiToggleButton-root': {
+      border: 'none',
+      borderRight: '1px solid var(--grey-200)',
+      display: 'inline-flex',
+      alignItems: 'center',
+      px: 2,
+      py: 1,
+      textTransform: 'none',
+      fontSize: '0.8125rem',
+      fontWeight: 600,
+      color: 'text.secondary',
+      borderRadius: '0 !important',
+      transition: 'background-color 0.15s ease, color 0.15s ease, box-shadow 0.15s ease',
+    },
+    '& .MuiToggleButton-root:last-of-type': {
+      borderRight: 'none',
+    },
+    '& .MuiToggleButton-root:hover': {
+      bgcolor: 'var(--common-white)',
+      boxShadow: '0 1px 3px rgba(0,0,0,0.06)',
+    },
+    '& .MuiToggleButton-root.Mui-selected': {
+      bgcolor: 'var(--common-white)',
+      color: 'var(--primary-main)',
+      fontWeight: 700,
+      boxShadow: '0 1px 2px rgba(0,0,0,0.06), 0 2px 8px rgba(0,0,0,0.1)',
+    },
+    '& .MuiToggleButton-root.Mui-selected:hover': {
+      bgcolor: 'var(--common-white)',
+    },
+  },
+  toggleCountRejected: {
+    ml: 0.75,
+    px: 0.75,
+    borderRadius: '4px',
+    bgcolor: '#fde8e8',
+    color: 'var(--error-dark)',
+    fontSize: '0.7rem',
+    fontWeight: 700,
+    lineHeight: 1.6,
+  },
+  toggleCountPending: {
+    ml: 0.75,
+    px: 0.75,
+    borderRadius: '4px',
+    bgcolor: 'var(--warning-light)',
+    color: 'var(--warning-main)',
+    fontSize: '0.7rem',
+    fontWeight: 700,
+    lineHeight: 1.6,
+  },
+  toggleCountReady: {
+    ml: 0.75,
+    px: 0.75,
+    borderRadius: '4px',
+    bgcolor: 'var(--success-light)',
+    color: 'var(--success-main)',
+    fontSize: '0.7rem',
+    fontWeight: 700,
+    lineHeight: 1.6,
+  },
+  tableContainer: {
+    borderRadius: 2,
+    overflow: 'hidden',
+  },
+  tableScroll: {
+    maxHeight: 'calc(100vh - 380px)',
+    overflowY: 'auto',
+    '&.MuiTableContainer-root': { overflowX: 'auto !important' },
+  },
+  table: {
+    width: '100%',
+    tableLayout: 'fixed',
+    minWidth: '980px',
+    '& .MuiTableBody-root .MuiTableRow-root:hover': { backgroundColor: 'var(--info-light) !important' },
+  },
+  emptyState: {
+    p: 4,
+    textAlign: 'center',
+  },
+  headerCell: {
+    backgroundColor: 'var(--grey-100)',
+    color: 'text.secondary',
+    fontSize: '0.75rem',
+    fontWeight: 600,
+    letterSpacing: '0.03em',
+    textTransform: 'uppercase',
+  },
+  colDocument: {
+    width: '17%',
+  },
+  colVersion: {
+    width: '8%',
+  },
+  colChanges: {
+    width: '25%',
+  },
+  colDetected: {
+    width: '13%',
+  },
+  colActions: {
+    width: '18%',
+  },
+  colDocumentReady: {
+    width: '20%',
+  },
+  colVersionReady: {
+    width: '11%',
+  },
+  colChangesReady: {
+    width: '19%',
+  },
+  colDetectedReady: {
+    width: '17%',
+  },
+  colStatus: {
+    width: '11%',
+  },
+  colCompleteness: {
+    width: '9%',
+  },
+  colActionsReady: {
+    width: '14%',
+  },
+  statusChip: {
+    fontWeight: 600,
+    fontSize: '0.75rem',
+    height: 'auto',
+    width: '100%',
+    borderRadius: '4px',
+    '& .MuiChip-icon': {
+      margin: '0 -2px 0 8px',
+    },
+    '& .MuiChip-label': {
+      whiteSpace: 'normal',
+      display: 'block',
+      textAlign: 'center',
+      py: 0.5,
+    },
+  },
+  documentNameRow: {
+    display: 'flex',
+    alignItems: 'center',
+    gap: 0.5,
+    minWidth: 0,
+  },
+  documentNameCell: {
+    fontSize: "14px",
+    fontWeight: 500,
+    flex: '1 1 auto',
+    minWidth: 0,
+    maxWidth: 320,
+    whiteSpace: 'normal',
+  },
+  detectedCell: {
+    fontSize: 'inherit',
+    maxWidth: 160,
+    whiteSpace: 'normal',
+  },
+  versionCell: {
+    color: 'var(--primary-main)',
+    fontWeight: 700,
+  },
+  changesCell: {
+    display: 'flex',
+    flexWrap: 'nowrap',
+    alignItems: 'center',
+    gap: 1,
+  },
+  changesBox: {
+    display: 'flex',
+    flexWrap: 'nowrap',
+    alignItems: 'stretch',
+    border: '1px solid',
+    borderColor: 'divider',
+    borderRadius: 1,
+    bgcolor: 'var(--grey-50, #fafafa)',
+    overflow: 'hidden',
+  },
+  changeTile: {
+    display: 'flex',
+    flexDirection: 'column',
+    alignItems: 'center',
+    justifyContent: 'center',
+    px: 1,
+    py: 0.375,
+    minWidth: 46,
+  },
+  changeTileLabel: {
+    display: 'block',
+    fontSize: '0.6rem',
+    fontWeight: 700,
+    letterSpacing: '0.03em',
+    textTransform: 'uppercase',
+    lineHeight: 1.2,
+    whiteSpace: 'nowrap',
+  },
+  changeTileValue: {
+    display: 'block',
+    fontSize: '0.85rem',
+    fontWeight: 700,
+    lineHeight: 1.3,
+    whiteSpace: 'nowrap',
+  },
+  changeTileDivider: {
+    width: '1px',
+    bgcolor: 'divider',
+    my: 0.5,
+  },
+  changeAdded: {
+    color: '#166534',
+  },
+  changeModified: {
+    color: '#1e40af',
+  },
+  changeRemoved: {
+    color: '#991b1b',
+  },
+  localDraftDot: {
+    width: 6,
+    height: 6,
+    borderRadius: '50%',
+    bgcolor: 'var(--primary-main)',
+  },
+  actionGroup: {
+    display: 'flex',
+    justifyContent: 'flex-end',
+    alignItems: 'center',
+    gap: 1,
+    flexWrap: 'wrap',
+  },
+  actionButton: {
+    whiteSpace: 'nowrap',
+    flexShrink: 0,
+  },
+  pagination: {
+    mt: 2,
+  },
+};

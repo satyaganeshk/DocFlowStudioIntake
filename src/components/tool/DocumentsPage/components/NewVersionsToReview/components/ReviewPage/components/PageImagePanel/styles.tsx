@@ -1,0 +1,70 @@
+export const styles = {
+  imagePanelWrap: {
+    width: '42%',
+    minWidth: 340,
+    height: '100%',
+    display: 'flex',
+    flexDirection: 'column',
+    borderRadius: 2,
+    overflow: 'hidden',
+  },
+  imagePanelHeader: {
+    display: 'flex',
+    justifyContent: 'space-between',
+    alignItems: 'center',
+    p: 2,
+    borderBottom: '1px solid',
+    borderColor: 'divider',
+    bgcolor: 'var(--grey-100)',
+    flexShrink: 0,
+  },
+  imagePanelTitleGroup: {
+    display: 'flex',
+    flexDirection: 'column',
+  },
+  imagePanelHint: {
+    mt: 0.25,
+  },
+  zoomControls: {
+    display: 'flex',
+    alignItems: 'center',
+    gap: 0.5,
+  },
+  zoomLabel: {
+    minWidth: 36,
+    textAlign: 'center',
+  },
+  imagePanelBody: {
+    flex: '1 1 auto',
+    minHeight: 0,
+    overflow: 'auto',
+    bgcolor: 'var(--common-white)',
+    p: 2,
+  },
+  pageImage: {
+    display: 'block',
+    transition: 'max-width 0.15s ease-in-out, max-height 0.15s ease-in-out',
+    boxShadow: 3,
+  },
+  pageImageWrap: {
+    display: 'flex',
+    flexDirection: 'column',
+    alignItems: 'center',
+    justifyContent: 'center',
+    minHeight: '100%',
+    mb: 3,
+    '&:last-child': { mb: 0 },
+  },
+  pageNav: {
+    display: 'flex',
+    justifyContent: 'center',
+    alignItems: 'center',
+    px: 2,
+    py: 1,
+    flexShrink: 0,
+  },
+  pageNavLabel: {
+    color: 'text.primary',
+    fontWeight: 700,
+  },
+};

@@ -1,0 +1,120 @@
+/* Import TailwindCSS if needed */
+@import 'tailwindcss';
+
+/* Define CSS Custom Properties (Variables) for Colors */
+:root {
+  /* Primary Colors */
+  --primary-main: #1f6f78;
+  --primary-light: #9dc3c8;
+  --primary-dark: #154e55;
+  --primary-contrast-text: #ffffff;
+
+  /* Secondary Colors */
+  --secondary-main: #0c0f24;
+  --secondary-light: #858791;
+  --secondary-dark: #3d3f50;
+  --secondary-contrast-text: #ffffff;
+
+  /* Warning Colors */
+  --warning-main: #895d0b;
+  --warning-light: #ffe1a4;
+  --warning-dark: #721c24;
+  --warning-contrast-text: #ffffff;
+
+  /* Success Colors */
+  --success-main: #1e774a;
+  --success-light: #ccf2db;
+  --success-dark: #0a454e;
+  --success-contrast-text: #ffffff;
+
+  /* Error Colors */
+  --error-main: #dc3545;
+  --error-light: #f2f8fd;
+  --error-dark: #9a2530;
+  --error-contrast-text: #ffffff;
+
+  /* Grey Colors */
+  --grey-100: #fafafa;
+  --grey-200: #e6e6e6;
+  --grey-300: #303030;
+
+  /* Info Colors */
+  --info-main: #0175db;
+  --info-light: #d9eafa;
+  --info-dark: #00325d;
+
+  /* Common Colors */
+  --common-black: #000000;
+  --common-white: #ffffff;
+
+  /* Orange Colors */
+  --orange-main: #ffa500;
+  --orange-light: #ffcc80;
+  --orange-dark: #ff8c00;
+
+  /* Font and Background Settings */
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: var(--common-white);
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Base Reset and Layout */
+html,
+body,
+#root {
+  max-width: 100%;
+  overflow-x: hidden;
+  background-color: var(--common-white);
+  color: var(--grey-300); /* Default text color */
+  margin: 0;
+  padding: 0;
+}
+
+/* Scrollbar styles */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--common-white);
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: #ccc;
+  border-radius: 4px;
+}
+
+/* Material UI Table Overrides */
+.MuiTableContainer-root {
+  max-width: 100%;
+  overflow-x: hidden !important;
+}
+
+.MuiTable-root {
+  width: 100% !important;
+  table-layout: fixed !important;
+}
+
+/* Typography */
+.MuiTypography-root {
+  color: var(--grey-300);
+}
+
+/* Chips, Snackbar, Alerts */
+
+.MuiSnackbarContent-root {
+  background-color: var(--success-main) !important;
+  color: var(--common-white) !important;
+}
+
+.MuiTableRow-root:hover {
+  background-color: var(--info-light) !important; /* Use your desired color */
+}
